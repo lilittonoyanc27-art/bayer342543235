@@ -1,0 +1,6 @@
+{
+  "name": "Гор и Гаянэ: Армянский и Испанский Tenses",
+  "description": "Интерактивный тренажер и соревнование по испанскому языку для Гора и Гаянэ: настоящее и прошедшее время, дуэлькто ответит больше, живые диалоги и глаголы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
